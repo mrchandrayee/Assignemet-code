@@ -1,0 +1,58 @@
+# Core Data Science Libraries
+numpy>=1.21.0
+pandas>=1.3.0
+matplotlib>=3.4.0
+seaborn>=0.11.0
+scipy>=1.7.0
+
+# Machine Learning
+scikit-learn>=1.0.0
+xgboost>=1.5.0
+lightgbm>=3.3.0
+
+# Deep Learning
+tensorflow>=2.8.0
+keras>=2.8.0
+torch>=1.11.0
+torchvision>=0.12.0
+
+# Computer Vision
+opencv-python>=4.5.0
+Pillow>=8.3.0
+
+# Natural Language Processing
+nltk>=3.7
+spacy>=3.4.0
+transformers>=4.18.0
+gensim>=4.2.0
+
+# Visualization
+plotly>=5.8.0
+bokeh>=2.4.0
+
+# Jupyter and Development
+jupyter>=1.0.0
+jupyterlab>=3.4.0
+ipykernel>=6.13.0
+
+# Data Processing
+beautifulsoup4>=4.10.0
+requests>=2.27.0
+
+# MLOps and Deployment
+docker>=5.0.0
+flask>=2.1.0
+fastapi>=0.75.0
+uvicorn>=0.17.0
+
+# Utilities
+tqdm>=4.64.0
+joblib>=1.1.0
+python-dotenv>=0.20.0
+
+# Statistical Analysis
+statsmodels>=0.13.0
+
+# GPU Support (Optional)
+# tensorflow-gpu>=2.8.0  # Uncomment if using GPU
+# torch-audio>=0.11.0    # Uncomment for audio processing
